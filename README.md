@@ -13,8 +13,18 @@
 
 <div align="center">
 
-wip⠀⠀⠀⠀.⠀⠀⠀
-[ 新book](https://fraggersinferno.atabook.org/)
+⠀⠀⠀wip⠀⠀⠀⠀<img src="https://64.media.tumblr.com/ae8a7be8ff2074a4c0c0d33276e20524/81aa5d634e7e9bb3-00/s75x75_c1/2cb267df4854eba1095bcf2172bf1e1fc0207645.gifv" width="15">⠀⠀⠀⠀[ 新book](https://fraggersinferno.atabook.org/)
 
 <div>
 
+<div align="center">
+
+c+h freely  .  w2i
+
+<div>
+
+<div align="center">
+
+dni boundary breakers
+
+<div>
