@@ -8,7 +8,7 @@
 <div>
   
 <p align="center">
-  <img src="[https://files.catbox.moe/fzpn1g.png](https://files.catbox.moe/726ejt.png)" width="250">
+  <img src="https://files.catbox.moe/726ejt.png" width="250">
 </p>
 
 <div align="center">
