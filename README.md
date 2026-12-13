@@ -8,7 +8,7 @@
 <div>
   
 <p align="center">
-  <img src="https://files.catbox.moe/726ejt.png" width="250">
+  <img src="https://files.catbox.moe/726ejt.png" width="220">
 </p>
 
 <div align="center">
@@ -20,11 +20,5 @@
 <div align="center">
 
 c+h freely  .  w2i
-
-<div>
-
-<div align="center">
-
-dni boundary breakers
 
 <div>
