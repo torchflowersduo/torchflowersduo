@@ -22,3 +22,15 @@
 c+h freely  .  w2i
 
 <div>
+
+<div align="center">
+
+dm arachnidace on dc if u have any issues with me
+
+<div>
+
+<div align="center">
+
+do not copy/post my skins, light inspo ok
+
+<div>
