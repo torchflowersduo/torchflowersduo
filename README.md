@@ -7,8 +7,7 @@
   
 <p align="center">
   <img src="https://files.catbox.moe/4v2vnq.png" width="300" align="left"></img></a>
-</p>
-      [<img src="https://files.catbox.moe/d0bkz2.png" width="85" align="left">](https://fraggersinferno.atabook.org)
+  </div>
 
-  <div align="center">
-      wip im figuring this out ok
+<div align="center">     
+  wip im figuring this out ok
