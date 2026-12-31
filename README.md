@@ -15,7 +15,7 @@
   <table>
   <tr>
     <th>
-      <br>
+      $\color{#dc9c6f}{\textsf{૮꒰˶  - ˕ -꒱ა}}$<br>
       $\color{#a63e41}{\textsf{3w4 sp/sx 397}}$<br>
       $\color{#dc9c6f}{\textsf{unlabeled he pref}}$<br>
       $\color{#a63e41}{\textsf{minor . 8/16}}$<br>
