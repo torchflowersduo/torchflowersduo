@@ -9,7 +9,7 @@
   <img src="https://files.catbox.moe/jlv7it.png" width="300" align="left"></img></a><br>
   </div>
 
-  [<img src="https://files.catbox.moe/h8siqh.png" width="85" align="center">](https://fraggersinferno.atabook.org/)
+  [<img src="https://files.catbox.moe/a2s52n.png" width="85" align="center">](https://fraggersinferno.atabook.org/)
 
 <div align="left">     
   <table>
