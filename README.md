@@ -20,7 +20,6 @@
       $\color{#dc9c6f}{\textsf{unlabeled he pref}}$<br>
       $\color{#a63e41}{\textsf{minor . 8/16}}$<br>
        $\color{#dc9c6f}{\textsf{pst/gmt-8}}$<br>
-      <br>
       </th>
 </tr>
 </table>
