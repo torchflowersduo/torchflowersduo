@@ -15,7 +15,7 @@
   <table>
   <tr>
     <th>
-      $\color{#dc9c6f}{\textsf{૮꒰˶  - ˕ -꒱ა}}$<br>
+      $\color{#dc9c6f}{\textsf{zᶻ ૮˶- ﻌ -˶ა⌒)ᦱ}}$<br>
       $\color{#a63e41}{\textsf{3w4 sp/sx 397}}$<br>
       $\color{#dc9c6f}{\textsf{unlabeled he pref}}$<br>
       $\color{#a63e41}{\textsf{minor . 8/16}}$<br>
@@ -44,6 +44,7 @@
     <th>
     $\color{#a63e41}{\textsf{do not drag me into unnecessary drama}}$<br>
       $\color{#dc9c6f}{\textsf{dm arachnidace on dc if you have issues with me or my friends}}$<br>
+      $\color{#a63e41}{\textsf{light inspo ok, do not post my skins anywhere}}$<br>
             </th>
 </tr>
 </table>
