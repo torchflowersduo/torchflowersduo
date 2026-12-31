@@ -42,7 +42,7 @@
  <table>
   <tr>
     <th>
-    $\color{#a63e41}{\textsf{uuvoid gc}}$do not drag me into unnecessary drama}}$<br>
+    $\color{#a63e41}{\textsf{do not drag me into unnecessary drama}}$<br>
       $\color{#dc9c6f}{\textsf{dm arachnidace on dc if you have issues with me or my friends}}$<br>
             </th>
 </tr>
