@@ -30,6 +30,6 @@
 <summary> $\color{#a63e41}{\textsf{oomfs}}$</summary>
 
 [matt](https://github.com/77crescentmoon)⠀⠀⠀[dice](https://github.com/SpaceKn1ghts)⠀⠀⠀[6ix](https://github.com/h6xoi)⠀⠀⠀[azu](https://github.com/nerdcoded)⠀⠀⠀[sugar](https://github.com/SugarsCuteRibbons)⠀⠀⠀[flame](https://github.com/vintagecasino)<br>
-⠀⠀⠀⠀⠀⠀⠀⠀ $\color{#a63e41}{\textsf{uuvoid gc}}$⠀⠀⠀ $\color{#dc9c6f}{\textsf{kyah gc}}$
+⠀⠀⠀⠀⠀⠀⠀⠀ $\color{#a63e41}{\textsf{uuvoid gc}}$⠀⠀⠀ $\color{#dc9c6f}{\textsf{(✿◠‿◠)}}$
 
 
