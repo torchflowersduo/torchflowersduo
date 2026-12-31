@@ -25,10 +25,27 @@
 </table>
 
   
+<div>
+  ⠀
+</div>
+
 <details>
 <summary> $\color{#a63e41}{\textsf{oomfs}}$</summary>
 
-[matt](https://github.com/77crescentmoon)⠀⠀⠀[dice](https://github.com/SpaceKn1ghts)⠀⠀⠀[6ix](https://github.com/h6xoi)⠀⠀⠀[azu](https://github.com/nerdcoded)⠀⠀⠀[sugar](https://github.com/SugarsCuteRibbons)<br>
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[matt](https://github.com/77crescentmoon)⠀⠀⠀[dice](https://github.com/SpaceKn1ghts)⠀⠀⠀[6ix](https://github.com/h6xoi)⠀⠀⠀[azu](https://github.com/nerdcoded)⠀⠀⠀[sugar](https://github.com/SugarsCuteRibbons)<br>
 ⠀⠀⠀⠀⠀⠀⠀⠀ $\color{#a63e41}{\textsf{uuvoid gc}}$⠀⠀⠀ $\color{#dc9c6f}{\textsf{(✿◠‿◠)}}$
+</details>
 
+<details>
+  <summary> $\color{#dc9c6f}{\textsf{important !}}$</summary>
+
+ <table>
+  <tr>
+    <th>
+    $\color{#a63e41}{\textsf{uuvoid gc}}$do not drag me into unnecessary drama}}$<br>
+      $\color{#dc9c6f}{\textsf{dm arachnidace on dc if you have issues with me or my friends}}$<br>
+            </th>
+</tr>
+</table>
+</details>
 
