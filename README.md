@@ -15,7 +15,7 @@
   <table>
   <tr>
     <th>
-      $\color{#dc9c6f}{\textsf{zᶻ ૮˶- ﻌ -˶ა⌒)ᦱ}}$<br>
+      <img src="https://files.catbox.moe/21i49j.png" width="70" height="~" alt="nya"><br>
       $\color{#a63e41}{\textsf{3w4 sp/sx 397}}$<br>
       $\color{#dc9c6f}{\textsf{unlabeled he pref}}$<br>
       $\color{#a63e41}{\textsf{minor . 8/16}}$<br>
